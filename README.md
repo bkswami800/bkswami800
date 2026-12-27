@@ -9,7 +9,7 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=bkswami800&color=0e75b6&style=for-the-badge&label=PROFILE+VIEWS)
+<!-- ![Profile Views](https://komarev.com/ghpvc/?username=bkswami800&color=0e75b6&style=for-the-badge&label=PROFILE+VIEWS) -->
 
 </div>
 
