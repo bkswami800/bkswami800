@@ -75,7 +75,7 @@
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -87,7 +87,7 @@
 
 <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bkswami800&layout=compact&theme=tokyonight&hide_border=true"/>
 
-</div>
+</div> -->
 
 
 ---
